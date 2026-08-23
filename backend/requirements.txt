@@ -1,0 +1,7 @@
+Flask==2.3.3
+Flask-CORS==3.0.10
+paho-mqtt==2.1.0
+# zigpy==0.60.0  // Commented out for testing without Zigbee hub
+# pyserial==3.5  // Commented out for testing without USB hub
+# opencv-python==4.8.1.78  // Commented out for testing without camera
+# numpy==1.24.3  // Commented out for testing without camera

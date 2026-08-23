@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwood Planner - Shopping List</title>
+    <link rel="stylesheet" href="/styles.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a id="homeTitle" class="home-title" href="/index.html">Underwood Planner</a>
+            <button id="logoutBtn" class="logout-btn" type="button">Log out</button>
+            <a id="homeLogo" class="home-logo" href="/index.html" aria-label="Home">
+                <span class="quarter top-left"></span>
+                <span class="quarter top-right"></span>
+                <span class="quarter bottom-left"></span>
+                <span class="quarter bottom-right"></span>
+            </a>
+        </div>
+    </header>
+    
+        <h1>Shopping List</h1>
+    
+    <main>
+        <div class="container">
+            
+            <h2>Add Items</h2>
+            <div class="common-items">
+                <h3>Common Items</h3>
+                <button class="button common-item-btn" data-item="Milk">Milk</button>
+                <button class="button common-item-btn" data-item="Bread">Bread</button>
+                <button class="button common-item-btn" data-item="Eggs">Eggs</button>
+                <button class="button common-item-btn" data-item="Cheese">Cheese</button>
+                <button class="button common-item-btn" data-item="Apples">Apples</button>
+                <button class="button common-item-btn" data-item="Bananas">Bananas</button>
+                <button class="button common-item-btn" data-item="Chicken">Chicken</button>
+                <button class="button common-item-btn" data-item="Rice">Rice</button>
+                <button class="button common-item-btn" data-item="Pasta">Pasta</button>
+                <button class="button common-item-btn" data-item="Tomatoes">Tomatoes</button>
+            </div>
+            <div class="add-custom">
+                <h3>Add Custom Item</h3>
+                <input type="text" id="custom-item" placeholder="Enter item name">
+                <button class="button" id="add-custom-btn">Add Item</button>
+            </div>
+            <div class="shopping-list">
+                <h3>Your Shopping List</h3>
+                <ul id="item-list"></ul>
+                <button class="button" id="save-list-btn">Save List</button>
+                <button class="button" id="clear-list-btn">Clear List</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Underwood Planner</p>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

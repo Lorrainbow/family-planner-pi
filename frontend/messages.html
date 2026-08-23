@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwood Planner - Messages</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header-inner">
+            <a id="homeTitle" class="home-title" href="/index.html">Underwood Planner</a>
+            <button id="logoutBtn" class="logout-btn" type="button">Log out</button>
+            <a id="homeLogo" class="home-logo" href="/index.html" aria-label="Home">
+                <span class="quarter top-left"></span>
+                <span class="quarter top-right"></span>
+                <span class="quarter bottom-left"></span>
+                <span class="quarter bottom-right"></span>
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h2>Messages</h2>
+            
+
+            <div class="message-compose">
+                <h3>Send a message</h3>
+                <div class="message-form">
+                    <label for="message-recipient">To:</label>
+                    <select id="message-recipient"></select>
+                    
+                    
+
+                    <label for="message-text">Message:</label>
+                    <textarea id="message-text" rows="5" placeholder="Type your message..."></textarea>
+
+                    <div class="message-actions">
+                        <button class="button" id="send-message-btn">Send</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="message-inbox">
+                <div class="message-tabs" role="tablist" aria-label="Message folders">
+                    <button class="message-tab active" type="button" data-tab="inbox">Inbox</button>
+                    <button class="message-tab" type="button" data-tab="sent">Sent</button>
+                </div>
+
+                <div class="message-list-panel">
+                    <ul id="inbox-list" class="message-list active-list"></ul>
+                    <ul id="sent-list" class="message-list"></ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Underwood Planner</p>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

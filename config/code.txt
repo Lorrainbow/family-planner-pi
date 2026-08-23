@@ -1,0 +1,2 @@
+wget -O models/face_recognition_sface_2021dec.onnx \
+https://github.com/opencv/opencv_zoo/raw/main/models/face_recognition_sface/model/face_recognition_sface_2021dec.onnx

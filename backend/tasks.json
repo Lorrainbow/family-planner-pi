@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1785941194847_58080783",
+    "description": "Empty bin",
+    "assignedTo": "dad",
+    "createdBy": "dad",
+    "createdAt": "2026-08-05T15:46:34.848357Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1785946683390_58349847",
+    "description": "Empty bin",
+    "assignedTo": "dad",
+    "createdBy": "mam",
+    "createdAt": "2026-08-05T17:18:03.390463Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1786235536601_8a49ffff",
+    "description": "Empty recycling",
+    "assignedTo": "david",
+    "createdBy": "david",
+    "createdAt": "2026-08-09T01:32:16.604529Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1786235540217_42ee9785",
+    "description": "Fill dishwasher",
+    "assignedTo": "david",
+    "createdBy": "david",
+    "createdAt": "2026-08-09T01:32:20.217638Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1786235581412_57dfe1a7",
+    "description": "Empty dishwasher",
+    "assignedTo": "sam",
+    "createdBy": "david",
+    "createdAt": "2026-08-09T01:33:01.412878Z",
+    "completed": true,
+    "completedAt": "2026-08-09T01:33:13.099Z"
+  },
+  {
+    "id": "1786235608450_50aeb304",
+    "description": "give me money",
+    "assignedTo": "dad",
+    "createdBy": "sam",
+    "createdAt": "2026-08-09T01:33:28.450725Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1786563720662_6a12938e",
+    "description": "Empty dishwasher",
+    "assignedTo": "sam",
+    "createdBy": "mam",
+    "createdAt": "2026-08-12T20:42:00.663491Z",
+    "completed": false,
+    "completedAt": null
+  },
+  {
+    "id": "1786563924247_cb2718c5",
+    "description": "Empty dishwasher",
+    "assignedTo": "sam",
+    "createdBy": "mam",
+    "createdAt": "2026-08-12T20:45:24.247394Z",
+    "completed": false,
+    "completedAt": null
+  }
+]

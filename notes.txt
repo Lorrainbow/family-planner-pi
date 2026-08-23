@@ -1,0 +1,5 @@
+pip install -r backend/requirements.txt
+python backend/app.py
+
+cd /opt/zigbee2mqtt
+pnpm start

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwood Planner - Tasks</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header-inner">
+            <a id="homeTitle" class="home-title" href="/index.html">Underwood Planner</a>
+            <button id="logoutBtn" class="logout-btn" type="button">Log out</button>
+            <a id="homeLogo" class="home-logo" href="/index.html" aria-label="Home">
+                <span class="quarter top-left"></span>
+                <span class="quarter top-right"></span>
+                <span class="quarter bottom-left"></span>
+                <span class="quarter bottom-right"></span>
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h2>Tasks</h2>
+            
+
+
+            <div class="task-list">
+                <h3>Your Active Tasks</h3>
+                <ul id="active-task-list"></ul>
+
+                <div class="completed-section">
+                    <div class="completed-header">
+                        <h3>Completed Tasks</h3>
+                        <button class="button" id="toggle-completed-btn">Show completed</button>
+                    </div>
+                    <ul id="completed-task-list" class="collapsed"></ul>
+                </div>
+            </div>
+
+
+
+            <div class="task-add">
+                <div class="task-assigned">
+                    <h3>Quick assignments</h3>
+                    <button class="button task-assigned-btn" data-task="Empty dishwasher" data-assignee="sam">Empty dishwasher → Sam</button>
+                    <button class="button task-assigned-btn" data-task="Fill dishwasher" data-assignee="david">Fill dishwasher → David</button>
+                    <button class="button task-assigned-btn" data-task="Empty recycling" data-assignee="david">Empty recycling → David</button>
+                    <button class="button task-assigned-btn" data-task="Empty recycling" data-assignee="sam">Empty recycling → Sam</button>
+                    <button class="button task-assigned-btn" data-task="Empty bin" data-assignee="dad">Empty bin → Dad</button>
+                </div>
+
+                <div class="task-custom">
+                    <h3>Add Task</h3>
+                    <p class="hint">Choose a quick assignment or enter your own task, then choose who it’s for and click Add Task.</p>
+                    <input type="text" id="custom-task" placeholder="Enter task description">
+                    <label for="task-assignee">Assign to:</label>
+                    <select id="task-assignee"></select>
+                    <button class="button" id="add-task-btn">Add Task</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Underwood Planner</p>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

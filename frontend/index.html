@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwood Planner</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a id="homeTitle" class="home-title" href="/index.html">Underwood Planner</a>
+            <button id="logoutBtn" class="logout-btn" type="button">Log out</button>
+            <a id="homeLogo" class="home-logo" href="/index.html" aria-label="Home">
+                <span class="quarter top-left"></span>
+                <span class="quarter top-right"></span>
+                <span class="quarter bottom-left"></span>
+                <span class="quarter bottom-right"></span>
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="circle-menu">
+            <div class="menu-item top-left">
+                <a id="shoppingLink" class="menu-link" href="/shopping-list.html">
+                    <span class="nav-label">Shopping</span>
+                    <span class="nav-badge" id="shoppingCount" aria-label="shopping count"></span>
+                </a>
+            </div>
+            <div class="menu-item top-right">
+                <a id="calendarLink" class="menu-link" href="/calendar.html">
+                    <span class="nav-label">Calendar</span>
+                    <span class="nav-badge" id="calendarCount" aria-label="calendar count"></span>
+                </a>
+            </div>
+            <div class="menu-item bottom-left">
+                <a id="tasksLink" class="menu-link" href="/tasks.html">
+                    <span class="nav-label">Tasks</span>
+                    <span class="nav-badge" id="tasksCount" aria-label="tasks count"></span>
+                </a>
+            </div>
+            <div class="menu-item bottom-right">
+                <a id="messagesLink" class="menu-link" href="/messages.html">
+                    <span class="nav-label">Messages</span>
+                    <span class="nav-badge" id="messagesCount" aria-label="messages count"></span>
+                </a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Underwood Planner</p>
+    </footer>
+</body>
+</html>

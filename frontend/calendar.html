@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwood Planner - Calendar</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a id="homeTitle" class="home-title" href="/index.html">Underwood Planner</a>
+            <button id="logoutBtn" class="logout-btn" type="button">Log out</button>
+            <a id="homeLogo" class="home-logo" href="/index.html" aria-label="Home">
+                <span class="quarter top-left"></span>
+                <span class="quarter top-right"></span>
+                <span class="quarter bottom-left"></span>
+                <span class="quarter bottom-right"></span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Calendar</h1>
+            <p>Connect your Google Calendar once and the app will reuse it locally.</p>
+            <button class="button" id="connect-calendar-btn" type="button">Connect Google Calendar</button>
+            <div class="calendar-tabs" role="tablist" aria-label="Calendar view range">
+                <button class="calendar-tab active" data-range="today" type="button">Today</button>
+                <button class="calendar-tab" data-range="tomorrow" type="button">Tomorrow</button>
+                <button class="calendar-tab" data-range="week" type="button">Week</button>
+            </div>
+            <p id="calendar-status" class="calendar-status">Checking connection…</p>
+            <ul id="calendar-events-list" class="calendar-events-list"></ul>
+            <details class="calendar-debug">
+                <summary>Show raw response</summary>
+                <pre id="calendar-debug-output">Waiting for response…</pre>
+            </details>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Underwood Planner</p>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "zigbee": {
+    "device_ids": {
+      "button1": "00:12:4B:00:1A:2B:3C:4D",
+      "button2": "00:12:4B:00:1A:2B:3C:4E"
+    },
+    "hub": {
+      "port": "/dev/ttyUSB0",
+      "baud_rate": 115200
+    }
+  },
+  "camera": {
+    "resolution": "1920x1080",
+    "frame_rate": 30,
+    "detection_threshold": 0.5
+  },
+  "mqtt": {
+    "broker": "localhost",
+    "port": 1883,
+    "topic_prefix": "zigbee2mqtt",
+    "client_id": "family-planner-pi",
+    "button_mappings": {
+      "fridge_switch": {
+        "single_button_1": {
+          "description": "Empty dishwasher",
+          "assignedTo": "sam"
+        },
+        "single_button_2": {
+          "description": "Empty recycling",
+          "assignedTo": "david"
+        },
+        "single_button_3": {
+          "description": "Empty dishwasher",
+          "assignedTo": "david"
+        },
+        "single_button_4": {
+          "description": "Empty recycling",
+          "assignedTo": "sam"
+        }  
+
+
+
+      }
+    }
+  },
+  "web": {
+    "host": "0.0.0.0",
+    "port": 5000
+  },
+  "google": {
+    "client_id": "CLIENTIDGOESHERE",
+    "client_secret": "CLIENTSECRET",
+    "redirect_uri": "http://localhost:5000/calendar/callback"
+  }
+}
